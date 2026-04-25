@@ -11,6 +11,10 @@ class EventRecorder {
 
     fun snapshot(): List<String> = events.toList()
 
+    fun clear() {
+        events.clear()
+    }
+
     fun chainEvents(): List<String> =
         events.filter { it.startsWith("BEFORE:") || it.startsWith("AFTER:") }
 
